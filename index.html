@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RentCheck NG | Check Lagos rent cost before you pay</title>
+<meta name="description" content="Free Lagos rent check. Add rent, agency, legal, caution, service and inspection fees. See total cost and red flags before you pay an agent.">
+<meta name="theme-color" content="#0b3d2e">
+<meta property="og:title" content="RentCheck NG">
+<meta property="og:description" content="Check the true cost of a Lagos house before you pay inspection fee.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b3d2e'/%3E%3Cpath d='M22 52 50 26l28 26v26H60V60H40v18H22z' fill='%23f6c453'/%3E%3C/svg%3E">
+<style>
+:root{--green:#0b3d2e;--green2:#116149;--gold:#f6c453;--cream:#fffaf0;--ink:#17211c;--muted:#5c6b63;--line:#dfe7e1;--red:#b42318;--amber:#b54708;--ok:#067647;--card:#fff;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--cream);color:var(--ink);line-height:1.5}
+a{color:var(--green2)} .wrap{width:min(1120px,100%);margin:auto;padding:0 18px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,250,240,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;color:var(--green);text-decoration:none}.mark{width:38px;height:38px;border-radius:11px;background:var(--green);display:grid;place-items:center;color:var(--gold);font-size:22px}.nav a.btn{width:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 20px;background:var(--gold);color:#231a00;font-weight:850;text-decoration:none;cursor:pointer;font-size:1rem;min-height:48px}.btn.green{background:var(--green);color:white}.btn.light{background:white;color:var(--green);border:1px solid var(--line)}.btn:active{transform:translateY(1px)}
+.hero{background:radial-gradient(circle at 88% 8%,rgba(246,196,83,.38),transparent 28%),linear-gradient(145deg,#082f23,#116149);color:white;padding:52px 0 44px}
+.eyebrow{font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-size:.78rem}h1{font-size:clamp(2.25rem,8vw,4.7rem);line-height:.98;margin:12px 0 18px;letter-spacing:-.04em;max-width:780px}.hero p{font-size:clamp(1.05rem,3vw,1.3rem);max-width:680px;color:#e8f3ee;margin:0 0 26px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;color:#d8e9df;font-size:.94rem}.trust span:before{content:"✓";color:var(--gold);font-weight:900;margin-right:7px}
+main{padding:34px 0 58px}.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);gap:24px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 12px 34px rgba(11,61,46,.07)}h2{font-size:1.55rem;line-height:1.15;margin:0 0 8px;color:var(--green)}h3{margin:24px 0 10px;color:var(--green)}.sub{color:var(--muted);margin:0 0 20px}
+label{display:block;font-weight:750;margin:16px 0 7px}label small{color:var(--muted);font-weight:550}input,select,textarea{width:100%;border:1.5px solid #cbd8d0;border-radius:12px;padding:13px 14px;font:inherit;background:white;color:var(--ink);min-height:50px}textarea{min-height:118px;resize:vertical}input:focus,select:focus,textarea:focus{outline:3px solid rgba(246,196,83,.55);border-color:var(--green2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.money{position:relative}.money span{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-weight:800;color:var(--muted)}.money input{padding-left:38px}
+.checks{display:grid;gap:10px;margin-top:10px}.check{display:flex;gap:11px;align-items:flex-start;background:#f7faf8;border:1px solid var(--line);border-radius:13px;padding:12px;cursor:pointer;margin:0;font-weight:650}.check input{width:22px;height:22px;min-height:22px;margin:1px 0 0;accent-color:var(--green2);flex:0 0 auto}.check small{display:block;color:var(--muted);font-weight:500}
+.result{position:sticky;top:86px}.verdict{border-radius:15px;padding:17px;background:#ecfdf3;border:1px solid #abefc6}.verdict.warn{background:#fffaeb;border-color:#fedf89}.verdict.danger{background:#fef3f2;border-color:#fecdca}.verdict strong{display:block;font-size:1.25rem}.verdict p{margin:5px 0 0;color:#34443b}
+.total{font-size:clamp(2rem,7vw,3.2rem);font-weight:950;letter-spacing:-.04em;color:var(--green);line-height:1.05;margin:8px 0}.rows{margin:18px 0;border-top:1px solid var(--line)}.row{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-bottom:1px solid var(--line)}.row span{color:var(--muted)}.row b{text-align:right;white-space:nowrap}
+.meter{height:12px;background:#e8eee9;border-radius:99px;overflow:hidden;margin:10px 0 6px}.meter i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px;transition:width .35s,background .35s}.score{display:flex;justify-content:space-between;font-size:.92rem;color:var(--muted)}
+.flags{padding-left:20px;margin:10px 0}.flags li{margin:7px 0}.empty{color:var(--muted)} .actions{display:grid;gap:10px;margin-top:20px}.actions .btn{width:100%}.note{font-size:.9rem;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}.step{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:20px}.step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--gold);margin-bottom:12px}.step h3{margin:0 0 6px}.step p{margin:0;color:var(--muted)}
+.faq{margin-top:24px}.faq details{background:white;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:10px 0}.faq summary{font-weight:850;cursor:pointer;color:var(--green)}.faq p{color:var(--muted)}
+footer{background:var(--green);color:#d8e9df;padding:30px 0}.footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer strong{color:white}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,80px);background:var(--ink);color:white;padding:12px 18px;border-radius:999px;opacity:0;transition:.25s;z-index:20;box-shadow:0 10px 30px rgba(0,0,0,.2)}.toast.show{transform:translate(-50%,0);opacity:1}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.result{position:static;order:-1}.steps{grid-template-columns:1fr}.hero{padding-top:38px}.nav .btn{padding:10px 14px}.card{padding:20px}}
+@media(max-width:520px){.two{grid-template-columns:1fr}.wrap{padding:0 14px}.brand{font-size:1rem}.nav a.btn{font-size:.9rem}h1{font-size:2.55rem}.row b{white-space:normal}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"RentCheck NG","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"NGN"},"description":"Free Lagos rent total cost and red flag checker."}</script>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#top" aria-label="RentCheck NG home"><span class="mark">⌂</span>RentCheck NG</a><a class="btn" href="#check">Check a house</a></div></header>
+<section class="hero" id="top"><div class="wrap">
+<div class="eyebrow">Lagos first. Free check.</div>
+<h1>Know the true cost before you pay inspection fee.</h1>
+<p>Add the rent and every fee the agent named. RentCheck NG shows your first payment, fee load and warning signs in plain English.</p>
+<div class="hero-actions"><a class="btn" href="#check">Start free check</a><a class="btn light" href="#how">How it works</a></div>
+<div class="trust"><span>No login</span><span>Nothing saved</span><span>Works on your phone</span><span>Share on WhatsApp</span></div>
+</div></section>
+
+<main class="wrap" id="check">
+<div class="grid">
+<section class="card" aria-labelledby="form-title">
+<h2 id="form-title">Check this house</h2>
+<p class="sub">Use the figures from the listing or agent message. Leave a fee at zero if the agent has not named it.</p>
+<form id="rentForm">
+<div class="two">
+<div><label for="area">Area in Lagos</label><input id="area" name="area" placeholder="Example: Yaba, Ikeja, Ajah" autocomplete="address-level2"></div>
+<div><label for="type">House type</label><select id="type" name="type"><option>Mini flat</option><option>Room self contain</option><option>1 bedroom flat</option><option selected>2 bedroom flat</option><option>3 bedroom flat</option><option>Duplex</option><option>Shop or office</option><option>Other</option></select></div>
+</div>
+<label for="listing">Paste the listing or agent message <small>optional</small></label>
+<textarea id="listing" placeholder="Paste the WhatsApp message here. We scan words like urgent payment, no inspection, personal account and pay today."></textarea>
+
+<h3>Money the agent asked for</h3>
+<div class="two">
+<div><label for="rent">Rent for one year</label><div class="money"><span>₦</span><input id="rent" inputmode="numeric" type="number" min="0" step="1000" value="1500000"></div></div>
+<div><label for="agency">Agency fee</label><div class="money"><span>₦</span><input id="agency" inputmode="numeric" type="number" min="0" step="1000" value="150000"></div></div>
+<div><label for="legal">Legal fee</label><div class="money"><span>₦</span><input id="legal" inputmode="numeric" type="number" min="0" step="1000" value="150000"></div></div>
+<div><label for="caution">Caution fee</label><div class="money"><span>₦</span><input id="caution" inputmode="numeric" type="number" min="0" step="1000" value="100000"></div></div>
+<div><label for="service">Service charge for one year</label><div class="money"><span>₦</span><input id="service" inputmode="numeric" type="number" min="0" step="1000" value="120000"></div></div>
+<div><label for="inspection">Inspection fee</label><div class="money"><span>₦</span><input id="inspection" inputmode="numeric" type="number" min="0" step="500" value="10000"></div></div>
+<div><label for="other">Other first payment</label><div class="money"><span>₦</span><input id="other" inputmode="numeric" type="number" min="0" step="1000" value="0"></div></div>
+<div><label for="budget">Your full budget <small>optional</small></label><div class="money"><span>₦</span><input id="budget" inputmode="numeric" type="number" min="0" step="10000" placeholder="Example: 2000000"></div></div>
+</div>
+
+<h3>Warning signs</h3>
+<p class="sub">Tick only what is true.</p>
+<div class="checks" id="checks">
+<label class="check"><input type="checkbox" value="18" data-flag="Agent is rushing you to pay today"><span>Agent is rushing me to pay today<small>Pressure can hide a problem with the house or owner.</small></span></label>
+<label class="check"><input type="checkbox" value="20" data-flag="No clear house address before payment"><span>No clear house address yet<small>You should know the street before money leaves your hand.</small></span></label>
+<label class="check"><input type="checkbox" value="18" data-flag="Payment goes to a personal account with a different name"><span>Payment name is not the agent or landlord<small>Ask why the names do not match.</small></span></label>
+<label class="check"><input type="checkbox" value="16" data-flag="No receipt or written agreement promised"><span>No receipt or agreement promised<small>Get every payment in writing.</small></span></label>
+<label class="check"><input type="checkbox" value="14" data-flag="Agent will not let you inspect before payment"><span>I cannot inspect before payment<small>Photos can come from another house.</small></span></label>
+<label class="check"><input type="checkbox" value="12" data-flag="Price looks far below similar houses nearby"><span>Price looks too cheap for the area<small>Cheap rent can be bait.</small></span></label>
+<label class="check"><input type="checkbox" value="12" data-flag="Fees keep changing or new fees appear"><span>Fees keep changing<small>Ask for the full list in one message.</small></span></label>
+<label class="check"><input type="checkbox" value="10" data-flag="Agent refuses landlord or caretaker contact"><span>Agent will not connect me to landlord or caretaker<small>You need proof the agent has the right to rent it.</small></span></label>
+</div>
+</form>
+</section>
+
+<aside class="card result" aria-live="polite" aria-labelledby="result-title">
+<h2 id="result-title">Your result</h2>
+<p class="sub" id="summaryLine">2 bedroom flat in Lagos</p>
+<div class="verdict" id="verdict"><strong id="verdictTitle">Check the details first</strong><p id="verdictText">See the house, confirm the owner and get the full fee list in writing before you pay.</p></div>
+<p class="note" style="margin:20px 0 0">First payment total</p>
+<div class="total" id="total">₦0</div>
+<div class="rows">
+<div class="row"><span>Rent</span><b id="rentOut">₦0</b></div>
+<div class="row"><span>All extra fees</span><b id="feesOut">₦0</b></div>
+<div class="row"><span>Fees as share of rent</span><b id="feeShare">0%</b></div>
+<div class="row"><span>True cost each month</span><b id="monthlyOut">₦0</b></div>
+<div class="row" id="budgetRow" hidden><span>Against your budget</span><b id="budgetOut"></b></div>
+</div>
+<strong>Risk score</strong>
+<div class="meter" aria-hidden="true"><i id="meterBar"></i></div>
+<div class="score"><span id="riskLabel">Low</span><span id="riskScore">0 / 100</span></div>
+<h3>Red flags found</h3>
+<ul class="flags" id="flags"><li class="empty">No warning sign ticked yet.</li></ul>
+<h3>Ask the agent</h3>
+<ul class="flags" id="questions"></ul>
+<div class="actions">
+<button class="btn green" id="whatsappBtn" type="button">Share result on WhatsApp</button>
+<button class="btn light" id="copyBtn" type="button">Copy result</button>
+<button class="btn light" id="resetBtn" type="button">Start again</button>
+</div>
+<p class="note">This tool checks figures and warning signs you enter. It does not verify an agent, landlord or house. Inspect the house and confirm ownership before payment.</p>
+</aside>
+</div>
+
+<section class="steps" id="how" aria-label="How RentCheck NG works">
+<article class="step"><b>1</b><h3>Add every fee</h3><p>Rent alone can hide agency, legal, caution, service and inspection costs.</p></article>
+<article class="step"><b>2</b><h3>Tick warning signs</h3><p>Pressure, no address and strange payment names raise the risk score.</p></article>
+<article class="step"><b>3</b><h3>Share before you pay</h3><p>Send the result to family on WhatsApp and ask the agent hard questions.</p></article>
+</section>
+
+<section class="card" aria-labelledby="before-title" style="margin-top:24px">
+<h2 id="before-title">Before you pay inspection fee</h2>
+<p class="sub">Good rent platforms make these points clear before money moves. Ask for the same proof from any agent.</p>
+<div class="two">
+<ul class="flags"><li>Full street address and house photos that match the visit</li><li>Full fee list in one written message</li><li>Free or clear inspection terms before payment</li></ul>
+<ul class="flags"><li>Landlord or caretaker contact for proof</li><li>Payment account name and receipt process</li><li>Move in date, rent period and refund terms in writing</li></ul>
+</div>
+</section>
+
+<section class="faq" aria-labelledby="faq-title">
+<h2 id="faq-title">Questions people ask</h2>
+<details><summary>Does RentCheck NG save my details?</summary><p>No. The check runs in your phone browser. We do not ask for login and we do not save your figures.</p></details>
+<details><summary>Can it tell me if an agent is real?</summary><p>No. It flags risk from what you enter. You still need to inspect the house, meet the landlord or caretaker and get receipts.</p></details>
+<details><summary>Which city comes first?</summary><p>Lagos comes first. Abuja and Port Harcourt can follow after Lagos users test the check.</p></details>
+<details><summary>What should I ask before inspection fee?</summary><p>Ask for the street, full fee list, who receives payment, receipt process and proof the agent can rent the house.</p></details>
+</section>
+</main>
+<footer><div class="wrap footer"><div><strong>RentCheck NG</strong><br>Check before you pay.</div><div>Lagos first. Free check. No login.</div></div></footer>
+<div class="toast" id="toast" role="status">Copied</div>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const fields=["rent","agency","legal","caution","service","inspection","other","budget"];
+const naira=v=>"₦"+Math.round(v||0).toLocaleString("en-NG");
+const num=id=>Math.max(0,Number($(id).value)||0);
+const scanRules=[
+ {re:/pay (today|now|immediately)|urgent payment|another person (is )?paying|first to pay/i,score:16,flag:"Message uses urgent payment pressure"},
+ {re:/no inspection|pay before (you )?inspect|inspection after payment/i,score:16,flag:"Message asks for payment before inspection"},
+ {re:/personal account|pay to my (brother|sister|friend|wife|husband)/i,score:14,flag:"Message points payment to another person"},
+ {re:/no receipt|receipt later|agreement later/i,score:12,flag:"Message delays receipt or agreement"},
+ {re:/send (the )?money first|deposit first|commitment fee/i,score:14,flag:"Message asks for money before proof"},
+ {re:/address after payment|location after payment/i,score:16,flag:"Message hides address until payment"}
+];
+let latestText="";
+function calculate(){
+ const rent=num("rent"), agency=num("agency"), legal=num("legal"), caution=num("caution"), service=num("service"), inspection=num("inspection"), other=num("other"), budget=num("budget");
+ const fees=agency+legal+caution+service+inspection+other;
+ const total=rent+fees;
+ const feeShare=rent?fees/rent*100:0;
+ const flags=[]; let score=0;
+ document.querySelectorAll("#checks input:checked").forEach(box=>{score+=Number(box.value);flags.push(box.dataset.flag)});
+ const listing=$("listing").value.trim();
+ scanRules.forEach(rule=>{if(rule.re.test(listing)&&!flags.includes(rule.flag)){score+=rule.score;flags.push(rule.flag)}});
+ if(rent>0&&feeShare>=40){score+=12;flags.push("Extra fees reach "+Math.round(feeShare)+"% of one year rent")}
+ else if(rent>0&&feeShare>=30){score+=7;flags.push("Extra fees are high at "+Math.round(feeShare)+"% of rent")}
+ if(inspection>=30000){score+=8;flags.push("Inspection fee is ₦30,000 or more")}
+ if(budget>0&&total>budget){score+=8;flags.push("Total cost passes your budget by "+naira(total-budget))}
+ if(rent===0){score+=10;flags.push("Rent figure is missing")}
+ score=Math.min(100,score);
+ const area=$("area").value.trim()||"Lagos";
+ const type=$("type").value;
+ $("summaryLine").textContent=type+" in "+area;
+ $("total").textContent=naira(total);
+ $("rentOut").textContent=naira(rent);
+ $("feesOut").textContent=naira(fees);
+ $("feeShare").textContent=Math.round(feeShare)+"%";
+ $("monthlyOut").textContent=naira(total/12);
+ $("budgetRow").hidden=!(budget>0);
+ if(budget>0)$("budgetOut").textContent=total<=budget?naira(budget-total)+" left":naira(total-budget)+" over";
+ $("riskScore").textContent=score+" / 100";
+ $("meterBar").style.width=score+"%";
+ let label="Low",title="Check the details first",text="See the house, confirm the owner and get the full fee list in writing before you pay.",cls="verdict",color="var(--ok)";
+ if(score>=55){label="High";title="Do not pay yet";text="Too many warning signs. Pause payment until the agent answers every question below in writing.";cls="verdict danger";color="var(--red)"}
+ else if(score>=28){label="Medium";title="Slow down and verify";text="Some warning signs need clear answers. Inspect first and confirm who owns the house.";cls="verdict warn";color="var(--amber)"}
+ $("riskLabel").textContent=label;
+ $("meterBar").style.background=color;
+ $("verdict").className=cls;
+ $("verdictTitle").textContent=title;
+ $("verdictText").textContent=text;
+ $("flags").innerHTML=flags.length?flags.map(f=>"<li>"+escapeHtml(f)+"</li>").join(""):'<li class="empty">No warning sign found from your answers.</li>';
+ const questions=["What is the full street address?","Can I inspect before any payment?","Who is the landlord or caretaker, and can I speak with them?","Is this the full fee list, with no new fee later?","Whose name is on the payment account, and will I get a receipt at once?"];
+ $("questions").innerHTML=questions.map(q=>"<li>"+q+"</li>").join("");
+ latestText=["RentCheck NG result",type+" in "+area,"First payment total: "+naira(total),"Rent: "+naira(rent),"Extra fees: "+naira(fees)+" ("+Math.round(feeShare)+"% of rent)","True monthly cost: "+naira(total/12),"Risk: "+label+" ("+score+"/100)","Verdict: "+title,flags.length?"Red flags: "+flags.join("; "):"Red flags: none found from my answers","Check before you pay: "+location.href].join("\n");
+}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
+document.querySelectorAll("input,select,textarea").forEach(el=>{el.addEventListener("input",calculate);el.addEventListener("change",calculate)});
+$("whatsappBtn").addEventListener("click",()=>{window.open("https://wa.me/?text="+encodeURIComponent(latestText),"_blank","noopener")});
+$("copyBtn").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(latestText);toast("Result copied")}catch(e){toast("Copy failed on this phone")}});
+$("resetBtn").addEventListener("click",()=>{$("rentForm").reset();$("rent").value=1500000;$("agency").value=150000;$("legal").value=150000;$("caution").value=100000;$("service").value=120000;$("inspection").value=10000;calculate();window.scrollTo({top:0,behavior:"smooth"})});
+calculate();
+})();
+</script>
+</body>
+</html>
