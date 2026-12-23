@@ -93,6 +93,62 @@ footer{background:#062e20;color:#cfe6d7;padding:30px 0}.footer{display:flex;just
 @media(min-width:861px){.close{display:none}}
 @media(max-width:520px){.two{grid-template-columns:1fr}.hero-actions .btn{flex:1 1 140px}.trust{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== Premium design upgrade 2026-12-23 ===== */
+:root{--green:#063626;--green2:#0b6b4a;--gold:#e3a93d;--bg:#eef1ec;--ink:#101b15;--muted:#5c6d62;--line:#dce4dc;--side:304px}
+body{background:radial-gradient(900px 500px at 15% -5%,#dcebe0 0,transparent 55%),var(--bg);font-size:16.5px;letter-spacing:-.006em}
+.wrap{width:min(1120px,100%);padding:0 34px}
+/* Right nav: refined rail */
+.side{background:linear-gradient(180deg,#052a1d 0%,#063626 55%,#04231a 100%);padding:34px 26px;border-left:1px solid rgba(227,169,61,.25)}
+.brand{font-size:1.32rem}.mark{width:46px;height:46px;border-radius:14px;box-shadow:0 8px 20px rgba(227,169,61,.35);font-size:1.25rem}
+.side nav{margin-top:46px;gap:6px}
+.side nav a{padding:13px 15px;border-radius:12px;border:1px solid transparent}
+.side nav a:hover,.side nav a.active{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.12)}
+.side .cta{margin-top:30px;box-shadow:0 12px 26px rgba(227,169,61,.28)}
+.btn{border-radius:13px;padding:14px 22px;letter-spacing:.01em;box-shadow:0 6px 18px rgba(6,54,38,.14)}
+.btn:active{transform:translateY(1px)}
+/* Hero */
+.hero{background:radial-gradient(720px 380px at 88% -10%,rgba(227,169,61,.34),transparent 60%),radial-gradient(600px 420px at -10% 110%,rgba(11,107,74,.85),transparent 60%),linear-gradient(150deg,#052a1d,#0b5c40);padding:78px 0 64px;border-bottom:4px solid var(--gold)}
+.eyebrow{display:inline-block;border:1px solid rgba(227,169,61,.55);border-radius:999px;padding:6px 13px;background:rgba(227,169,61,.12)}
+h1{font-size:clamp(2.45rem,5.2vw,4.15rem);letter-spacing:-.042em;margin:20px 0}
+.hero p{font-size:1.18rem;line-height:1.65}
+.trust{gap:12px 30px;font-weight:600}
+/* Cards and layout */
+main{padding:44px 0 72px}.grid{gap:26px}
+.card{border-radius:22px;padding:32px;border-color:#d3ded4;box-shadow:0 18px 44px rgba(6,54,38,.09),0 2px 8px rgba(6,54,38,.05)}
+h2{font-size:1.68rem;letter-spacing:-.03em}h3{font-size:1.12rem;margin:30px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+.card h3:first-of-type{border-top:0;padding-top:0}
+.sub{line-height:1.6}
+label{margin:18px 0 8px;font-size:.98rem}
+input,select,textarea{border-radius:13px;padding:13px 15px;min-height:54px;background:#fbfcfb;transition:border-color .18s,box-shadow .18s,background .18s}
+input::placeholder,textarea::placeholder{color:#93a198}
+input:hover,select:hover,textarea:hover{border-color:#a9c0ae}
+input:focus,select:focus,textarea:focus{background:#fff;box-shadow:0 0 0 4px rgba(227,169,61,.28);outline:none}
+.money span{left:15px}.money input{padding-left:40px;font-weight:600}
+.check{border-radius:14px;padding:14px;background:#f8faf8}
+.check:has(input:checked){border-color:var(--green2);background:#edf6f0;box-shadow:inset 0 0 0 1px var(--green2)}
+.check-btn{min-height:60px;font-size:1.1rem;border-radius:15px}
+/* Result panel */
+.result{background:linear-gradient(180deg,#ffffff,#f4f8f4);top:26px}
+.verdict{border-radius:16px;padding:18px}
+.total{font-size:clamp(2.3rem,4.4vw,3.3rem)}
+.rows{margin:20px 0}.row{padding:12px 0}
+.meter{height:14px}
+.flags li{margin:9px 0;line-height:1.55}
+.actions{gap:11px}
+/* Steps, before, faq */
+.steps{gap:18px;margin:34px 0}
+.step{border-radius:20px;padding:26px;box-shadow:0 12px 30px rgba(6,54,38,.07)}
+.step b{width:42px;height:42px;box-shadow:0 8px 18px rgba(227,169,61,.35)}
+.faq{margin-top:34px}.faq details{border-radius:16px;padding:18px 20px}
+footer{padding:38px 0;border-top:4px solid var(--gold)}
+@media(max-width:860px){
+ .wrap{padding:0 18px}.hero{padding:44px 0 40px}h1{font-size:2.3rem}
+ .card{padding:24px 20px;border-radius:20px}main{padding:30px 0 64px}
+ .topbar{padding:13px 18px;box-shadow:0 10px 26px rgba(4,35,26,.28)}
+ .result-bar{border-radius:18px}
+}
+@media(max-width:520px){h1{font-size:2.05rem}.trust{grid-template-columns:1fr 1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"RentCheck NG","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"NGN"},"description":"Free Lagos rent total cost and red flag checker."}</script>
 </head><body>
