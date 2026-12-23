@@ -123,7 +123,7 @@ footer{background:#062e20;color:#cfe6d7;padding:30px 0}.footer{display:flex;just
 <div class="grid">
 <section class="card" aria-labelledby="form-title">
 <h2 id="form-title">Check this house</h2>
-<p class="sub">Use the figures from the listing or agent message. Leave a fee at zero if the agent has not named it.</p>
+<p class="sub">Use the figures from the listing or agent message. Leave a fee blank if the agent has not named it.</p>
 <form id="rentForm">
 <div class="two">
 <div><label for="area">Area in Lagos</label><input id="area" name="area" placeholder="Example: Yaba, Ikeja, Ajah" autocomplete="address-level2"></div>
@@ -134,13 +134,13 @@ footer{background:#062e20;color:#cfe6d7;padding:30px 0}.footer{display:flex;just
 
 <h3>Money the agent asked for</h3>
 <div class="two">
-<div><label for="rent">Rent for one year</label><div class="money"><span>₦</span><input id="rent" inputmode="numeric" type="number" min="0" step="1000" value="1500000"></div></div>
-<div><label for="agency">Agency fee</label><div class="money"><span>₦</span><input id="agency" inputmode="numeric" type="number" min="0" step="1000" value="150000"></div></div>
-<div><label for="legal">Legal fee</label><div class="money"><span>₦</span><input id="legal" inputmode="numeric" type="number" min="0" step="1000" value="150000"></div></div>
-<div><label for="caution">Caution fee</label><div class="money"><span>₦</span><input id="caution" inputmode="numeric" type="number" min="0" step="1000" value="100000"></div></div>
-<div><label for="service">Service charge for one year</label><div class="money"><span>₦</span><input id="service" inputmode="numeric" type="number" min="0" step="1000" value="120000"></div></div>
-<div><label for="inspection">Inspection fee</label><div class="money"><span>₦</span><input id="inspection" inputmode="numeric" type="number" min="0" step="500" value="10000"></div></div>
-<div><label for="other">Other first payment</label><div class="money"><span>₦</span><input id="other" inputmode="numeric" type="number" min="0" step="1000" value="0"></div></div>
+<div><label for="rent">Rent for one year</label><div class="money"><span>₦</span><input id="rent" inputmode="numeric" type="number" min="0" step="1000" placeholder="Example: 1500000"></div></div>
+<div><label for="agency">Agency fee</label><div class="money"><span>₦</span><input id="agency" inputmode="numeric" type="number" min="0" step="1000" placeholder="Example: 150000"></div></div>
+<div><label for="legal">Legal fee</label><div class="money"><span>₦</span><input id="legal" inputmode="numeric" type="number" min="0" step="1000" placeholder="Example: 150000"></div></div>
+<div><label for="caution">Caution fee</label><div class="money"><span>₦</span><input id="caution" inputmode="numeric" type="number" min="0" step="1000" placeholder="Example: 100000"></div></div>
+<div><label for="service">Service charge for one year</label><div class="money"><span>₦</span><input id="service" inputmode="numeric" type="number" min="0" step="1000" placeholder="Example: 120000"></div></div>
+<div><label for="inspection">Inspection fee</label><div class="money"><span>₦</span><input id="inspection" inputmode="numeric" type="number" min="0" step="500" placeholder="Example: 10000"></div></div>
+<div><label for="other">Other first payment</label><div class="money"><span>₦</span><input id="other" inputmode="numeric" type="number" min="0" step="1000" placeholder="Example: 50000"></div></div>
 <div><label for="budget">Your full budget <small>optional</small></label><div class="money"><span>₦</span><input id="budget" inputmode="numeric" type="number" min="0" step="10000" placeholder="Example: 2000000"></div></div>
 </div>
 
@@ -163,22 +163,22 @@ footer{background:#062e20;color:#cfe6d7;padding:30px 0}.footer{display:flex;just
 
 <aside class="card result" id="resultCard" tabindex="-1" aria-live="polite" aria-labelledby="result-title">
 <h2 id="result-title">Your result</h2>
-<p class="sub" id="summaryLine">2 bedroom flat in Lagos</p>
-<div class="verdict" id="verdict"><strong id="verdictTitle">Check the details first</strong><p id="verdictText">See the house, confirm the owner and get the full fee list in writing before you pay.</p></div>
+<p class="sub" id="summaryLine">Add your figures to see the result</p>
+<div class="verdict" id="verdict"><strong id="verdictTitle">Add your figures first</strong><p id="verdictText">Enter the rent and fees the agent named. Your total and risk score will show here.</p></div>
 <p class="note" style="margin:20px 0 0">First payment total</p>
-<div class="total" id="total">₦0</div>
+<div class="total" id="total">—</div>
 <div class="rows">
-<div class="row"><span>Rent</span><b id="rentOut">₦0</b></div>
-<div class="row"><span>All extra fees</span><b id="feesOut">₦0</b></div>
-<div class="row"><span>Fees as share of rent</span><b id="feeShare">0%</b></div>
-<div class="row"><span>True cost each month</span><b id="monthlyOut">₦0</b></div>
+<div class="row"><span>Rent</span><b id="rentOut">—</b></div>
+<div class="row"><span>All extra fees</span><b id="feesOut">—</b></div>
+<div class="row"><span>Fees as share of rent</span><b id="feeShare">—</b></div>
+<div class="row"><span>True cost each month</span><b id="monthlyOut">—</b></div>
 <div class="row" id="budgetRow" hidden><span>Against your budget</span><b id="budgetOut"></b></div>
 </div>
 <strong>Risk score</strong>
 <div class="meter" aria-hidden="true"><i id="meterBar"></i></div>
-<div class="score"><span id="riskLabel">Low</span><span id="riskScore">0 / 100</span></div>
+<div class="score"><span id="riskLabel">Not checked yet</span><span id="riskScore">— / 100</span></div>
 <h3>Red flags found</h3>
-<ul class="flags" id="flags"><li class="empty">No warning sign ticked yet.</li></ul>
+<ul class="flags" id="flags"><li class="empty">Add your figures and tick any warning sign.</li></ul>
 <h3>Ask the agent</h3>
 <ul class="flags" id="questions"></ul>
 <div class="actions">
@@ -216,7 +216,7 @@ footer{background:#062e20;color:#cfe6d7;padding:30px 0}.footer{display:flex;just
 <footer><div class="wrap footer"><div><strong>RentCheck NG</strong><br>Check before you pay.</div><div>Lagos first. Free check. No login.</div></div></footer>
 </div>
 <div class="result-bar" id="resultBar" aria-hidden="true">
-<div><small>First payment</small><strong id="barTotal">₦0</strong><span class="bar-meta" id="barMeta">Check the details first</span></div>
+<div><small>First payment</small><strong id="barTotal">—</strong><span class="bar-meta" id="barMeta">Add your figures first</span></div>
 <button class="btn" id="seeResultBtn" type="button" tabindex="-1">See result</button>
 </div>
 <div class="toast" id="toast" role="status">Copied</div>
@@ -256,21 +256,22 @@ function calculate(){
  else if(rent>0&&feeShare>=30){score+=7;flags.push("Extra fees are high at "+Math.round(feeShare)+"% of rent")}
  if(inspection>=30000){score+=8;flags.push("Inspection fee is ₦30,000 or more")}
  if(budget>0&&total>budget){score+=8;flags.push("Total cost passes your budget by "+naira(total-budget))}
- if(rent===0){score+=10;flags.push("Rent figure is missing")}
+ const hasInput=total>0||budget>0||flags.length>0||listing.length>0;
+ if(hasInput&&rent===0){score+=10;flags.push("Rent figure is missing")}
  score=Math.min(100,score);
  const area=$("area").value.trim()||"Lagos";
  const type=$("type").value;
- $("summaryLine").textContent=type+" in "+area;
- $("total").textContent=naira(total);
- $("rentOut").textContent=naira(rent);
- $("feesOut").textContent=naira(fees);
- $("feeShare").textContent=Math.round(feeShare)+"%";
- $("monthlyOut").textContent=naira(total/12);
+ $("summaryLine").textContent=hasInput?type+" in "+area:"Add your figures to see the result";
+ $("total").textContent=hasInput?naira(total):"—";
+ $("rentOut").textContent=hasInput?naira(rent):"—";
+ $("feesOut").textContent=hasInput?naira(fees):"—";
+ $("feeShare").textContent=hasInput?Math.round(feeShare)+"%":"—";
+ $("monthlyOut").textContent=hasInput?naira(total/12):"—";
  $("budgetRow").hidden=!(budget>0);
  if(budget>0)$("budgetOut").textContent=total<=budget?naira(budget-total)+" left":naira(total-budget)+" over";
- $("riskScore").textContent=score+" / 100";
+ $("riskScore").textContent=hasInput?score+" / 100":"— / 100";
  $("meterBar").style.width=score+"%";
- let label="Low",title="Check the details first",text="See the house, confirm the owner and get the full fee list in writing before you pay.",cls="verdict",color="var(--ok)";
+ let label=hasInput?"Low":"Not checked yet",title=hasInput?"Check the details first":"Add your figures first",text=hasInput?"See the house, confirm the owner and get the full fee list in writing before you pay.":"Enter the rent and fees the agent named. Your total and risk score will show here.",cls="verdict",color="var(--ok)";
  if(score>=55){label="High";title="Do not pay yet";text="Too many warning signs. Pause payment until the agent answers every question below in writing.";cls="verdict danger";color="var(--red)"}
  else if(score>=28){label="Medium";title="Slow down and verify";text="Some warning signs need clear answers. Inspect first and confirm who owns the house.";cls="verdict warn";color="var(--amber)"}
  $("riskLabel").textContent=label;
@@ -278,19 +279,19 @@ function calculate(){
  $("verdict").className=cls;
  $("verdictTitle").textContent=title;
  $("verdictText").textContent=text;
- $("barTotal").textContent=naira(total);
- $("barMeta").textContent=title+" · Risk "+label+" "+score+"/100";
- $("flags").innerHTML=flags.length?flags.map(f=>"<li>"+escapeHtml(f)+"</li>").join(""):'<li class="empty">No warning sign found from your answers.</li>';
+ $("barTotal").textContent=hasInput?naira(total):"—";
+ $("barMeta").textContent=hasInput?title+" · Risk "+label+" "+score+"/100":"Add your figures first";
+ $("flags").innerHTML=flags.length?flags.map(f=>"<li>"+escapeHtml(f)+"</li>").join(""):hasInput?'<li class="empty">No warning sign found from your answers.</li>':'<li class="empty">Add your figures and tick any warning sign.</li>';
  const questions=["What is the full street address?","Can I inspect before any payment?","Who is the landlord or caretaker, and can I speak with them?","Is this the full fee list, with no new fee later?","Whose name is on the payment account, and will I get a receipt at once?"];
  $("questions").innerHTML=questions.map(q=>"<li>"+q+"</li>").join("");
- latestText=["RentCheck NG result",type+" in "+area,"First payment total: "+naira(total),"Rent: "+naira(rent),"Extra fees: "+naira(fees)+" ("+Math.round(feeShare)+"% of rent)","True monthly cost: "+naira(total/12),"Risk: "+label+" ("+score+"/100)","Verdict: "+title,flags.length?"Red flags: "+flags.join("; "):"Red flags: none found from my answers","Check before you pay: "+location.href].join("\n");
+ latestText=!hasInput?"Add your figures first on RentCheck NG: "+location.href:["RentCheck NG result",type+" in "+area,"First payment total: "+naira(total),"Rent: "+naira(rent),"Extra fees: "+naira(fees)+" ("+Math.round(feeShare)+"% of rent)","True monthly cost: "+naira(total/12),"Risk: "+label+" ("+score+"/100)","Verdict: "+title,flags.length?"Red flags: "+flags.join("; "):"Red flags: none found from my answers","Check before you pay: "+location.href].join("\n");
 }
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
 document.querySelectorAll("input,select,textarea").forEach(el=>{el.addEventListener("input",calculate);el.addEventListener("change",calculate)});
 $("whatsappBtn").addEventListener("click",()=>{window.open("https://wa.me/?text="+encodeURIComponent(latestText),"_blank","noopener")});
 $("copyBtn").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(latestText);toast("Result copied")}catch(e){toast("Copy failed on this phone")}});
-$("resetBtn").addEventListener("click",()=>{$("rentForm").reset();$("rent").value=1500000;$("agency").value=150000;$("legal").value=150000;$("caution").value=100000;$("service").value=120000;$("inspection").value=10000;calculate();window.scrollTo({top:0,behavior:"smooth"})});
+$("resetBtn").addEventListener("click",()=>{$("rentForm").reset();calculate();window.scrollTo({top:0,behavior:"smooth"})});
 function goToResult(){
  calculate();
  const card=$("resultCard");
